@@ -4,6 +4,10 @@ See what a server finds out about you.
 
 Side Eye is a client mod for Minecraft 26.3 (Fabric). It shows a small message when a server tries to learn something about your game, and keeps a list for every server.
 
+**Type `/sideeye` to open the list**, or use the button in the pause menu and in the server list.
+
+![The list for a server, with a green card for what other mods hid and one card for each thing the server tried](images/list.png)
+
 ## What it shows
 
 - **Hidden mod checks:** signs and anvils with hidden texts that make your game answer whether a mod is installed. You see which mods were checked and which were found.
@@ -13,7 +17,9 @@ Side Eye is a client mod for Minecraft 26.3 (Fabric). It shows a small message w
 - **Hidden messages:** when a server's pack makes Minecraft's own messages invisible, for example about failed downloads.
 - **What your game tells on its own:** like the mods that announce themselves to every server.
 
-Open the list with `/sideeye`, or with the button in the pause menu and in the server list.
+Click a card to see the details:
+
+![Details of a resource pack fingerprint: the server tested 32 packs and 6 were already there](images/fingerprint.png)
 
 ## What it does not do
 
