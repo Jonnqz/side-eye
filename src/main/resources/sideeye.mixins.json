@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "de.sideeye.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ConnectionMixin", "ListenerMixin", "SignMixin", "AnvilMixin", "SystemToastMixin", "PackSourceMixin", "ToastSlots"],
+  "injectors": { "defaultRequire": 1 }
+}

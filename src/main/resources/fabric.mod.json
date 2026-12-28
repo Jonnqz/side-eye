@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "sideeye",
+  "version": "${version}",
+  "name": "Side Eye",
+  "description": "Shows what a server finds out about you: hidden mod checks through signs and anvils, suspicious resource packs, hidden toasts, and what your game tells on its own. It only shows, it does not block or change anything, and it never connects to the internet.",
+  "authors": ["Jonnqz"],
+  "contact": { "sources": "https://github.com/Jonnqz/side-eye", "issues": "https://github.com/Jonnqz/side-eye/issues" },
+  "license": "MIT",
+  "icon": "assets/sideeye/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["de.sideeye.SideEye"] },
+  "mixins": ["sideeye.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "26.3.x", "fabric-api": "*", "java": ">=25" }
+}
