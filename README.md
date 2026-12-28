@@ -1,3 +1,5 @@
+<img src="src/main/resources/assets/sideeye/icon.png" width="128" alt="An observer block that looks to the side">
+
 # Side Eye
 
 See what a server finds out about you.
@@ -43,4 +45,6 @@ The jar is then in `build/libs`.
 
 ## License
 
-[MIT](LICENSE)
+[MIT](LICENSE), except for the icon. It is based on Minecraft's observer texture, which belongs to Mojang.
+
+Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
